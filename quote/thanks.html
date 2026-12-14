@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+
+  <title>Thank You | Coyote Plumbing LLC</title>
+  <meta name="description" content="Thanks for your quote request. Coyote Plumbing LLC will call or text you back soon." />
+  <meta name="theme-color" content="#1f1f1f" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon.ico" sizes="32x32" />
+
+  <!-- ===================================================================
+       META PIXEL (optional, free). Leave commented out until you have an ID.
+       To turn on: replace PIXEL_ID below with your Meta Pixel ID (numbers only)
+       and delete the comment start marker line above the script
+       and the comment end marker line below it.
+       Do the same on quote/index.html. The "Lead" event below counts each
+       completed quote request so Meta can measure which posts bring leads.
+       =================================================================== -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'PIXEL_ID');
+    fbq('track', 'PageView');
+    fbq('track', 'Lead');
+  </script>
+  -->
+
+  <style>
+    :root {
+      --dark: #1f1f1f;
+      --tan: #d8b574;
+      --gold: #c7953c;
+      --cream: #fff8ec;
+      --light: #f6efe2;
+      --text: #333;
+      --muted: #666;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; background: var(--tan); color: var(--dark); font-weight: 800; padding: 10px 14px; border-radius: 8px; }
+    .skip-link:focus { top: 12px; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+    .topbar { background: var(--dark); color: white; padding: 8px 7%; display: flex; justify-content: space-between; align-items: center; gap: 8px 20px; flex-wrap: wrap; font-size: 0.95rem; }
+    .topbar strong { color: var(--tan); }
+    .topbar-call { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 2px; font-weight: 700; }
+
+    header { background: var(--dark); color: white; padding: 18px 7% 34px; }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 26px; }
+    .logo { font-size: 1.55rem; font-weight: 800; letter-spacing: 0.5px; line-height: 1.15; }
+    .logo span { color: var(--tan); }
+    .nav-links { display: flex; gap: 6px 22px; font-size: 0.95rem; flex-wrap: wrap; }
+    .nav-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 2px; }
+    .nav-links a:hover { color: var(--tan); }
+
+    .intro { max-width: 720px; }
+    .hero-label { color: var(--tan); text-transform: uppercase; font-weight: 700; letter-spacing: 1.2px; margin-bottom: 8px; }
+    .intro h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.08; margin-bottom: 12px; }
+    .intro p { font-size: 1.1rem; color: #f2f2f2; }
+
+    .btn { padding: 14px 22px; border-radius: 999px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; line-height: 1.2; text-align: center; transition: 0.2s ease; }
+    .btn-primary { background: var(--tan); color: #1f1f1f; }
+    .btn-secondary { border: 2px solid white; color: white; }
+    .btn:hover { transform: translateY(-2px); }
+
+    main { padding: 28px 7% 56px; }
+    .layout { max-width: 1050px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+    .form-card { background: var(--dark); color: white; padding: 28px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.15); }
+    .form-card h2 { color: var(--tan); margin-bottom: 6px; font-size: 1.5rem; }
+    .form-card .hint { color: #efefef; margin-bottom: 16px; }
+    .quote-form { display: grid; gap: 14px; }
+    .field { display: grid; gap: 6px; }
+    .field label { font-weight: 700; color: #f2f2f2; }
+    .field label .opt { font-weight: 400; color: #cfcfcf; }
+    .req { color: var(--tan); }
+    input, textarea, select, button { font-family: inherit; }
+    input, textarea, select { width: 100%; padding: 14px; border: none; border-radius: 10px; font-size: 1rem; line-height: 1.4; min-height: 48px; color: var(--text); background: #fff; }
+    textarea { min-height: 100px; resize: vertical; }
+    input[type="file"] { padding: 10px 12px; }
+    .small { font-size: 0.92rem; color: #d8d8d8; }
+    .small a { color: var(--tan); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    button { border: none; cursor: pointer; font-size: 1.05rem; }
+    .quote-form button { width: 100%; }
+    .quote-form button[disabled] { opacity: 0.7; cursor: progress; }
+    .error { color: #ffd9a8; font-weight: 700; }
+
+    .side { display: grid; gap: 18px; }
+    .side figure { border-radius: 18px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.10); background: white; }
+    .side figcaption { padding: 10px 14px; font-size: 0.92rem; color: var(--muted); }
+    .side-card { background: white; padding: 22px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); border-top: 5px solid var(--gold); }
+    .side-card h3 { color: var(--dark); margin-bottom: 8px; }
+    .checklist { list-style: none; display: grid; gap: 6px; }
+    .checklist li::before { content: "✓ "; color: var(--gold); font-weight: 800; }
+    .side-card a.phone { color: var(--dark); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+
+    .thanks { max-width: 680px; margin: 10px auto 0; background: white; padding: 34px 28px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); border-top: 5px solid var(--gold); text-align: center; }
+    .thanks h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); color: var(--dark); margin-bottom: 10px; }
+    .thanks p { color: var(--muted); margin-bottom: 14px; }
+    .thanks .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+    .thanks .btn-outline { border: 2px solid var(--dark); color: var(--dark); }
+
+    footer { background: #141414; color: #ccc; text-align: center; padding: 24px 7%; font-size: 0.95rem; }
+    .call-bar { display: none; }
+
+    @media (max-width: 780px) {
+      .topbar, footer { padding-left: 20px; padding-right: 20px; }
+      header { padding: 14px 20px 26px; }
+      nav { align-items: flex-start; flex-direction: column; gap: 4px; margin-bottom: 16px; }
+      .nav-links { width: 100%; gap: 0 16px; }
+      main { padding: 20px 16px 44px; }
+      .layout { grid-template-columns: 1fr; }
+      .form-card { padding: 20px 16px; }
+      .side figure { order: 2; }
+      .call-bar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: rgba(20, 20, 20, 0.96); border-top: 3px solid var(--tan); }
+      .call-bar a { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 999px; background: var(--tan); color: #1f1f1f; font-weight: 800; font-size: 1.05rem; }
+      body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+      body:has(.quote-form:focus-within) .call-bar { display: none; }
+      body:has(.quote-form:focus-within) { padding-bottom: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <p><strong>Serving:</strong> Moore County &amp; surrounding NC areas</p>
+    <a class="topbar-call" href="tel:+19109030387"><strong>Call/Text:</strong>&nbsp;910-903-0387</a>
+  </div>
+
+  <header>
+    <nav aria-label="Primary">
+      <a class="logo" href="../">Coyote <span>Plumbing</span> LLC</a>
+      <div class="nav-links">
+        <a href="../#services">Services</a>
+        <a href="../#gallery">Our Work</a>
+        <a href="../">Home</a>
+      </div>
+    </nav>
+    <div class="intro">
+      <div class="hero-label">Quote Request Received</div>
+      <h1>Thank you!</h1>
+    </div>
+  </header>
+
+  <main>
+    <div class="thanks">
+      <h2>We got your request.</h2>
+      <p>Thanks for reaching out to Coyote Plumbing LLC. We'll call or text you back soon to talk about your project.</p>
+      <p>Want to send photos? Text them to <a href="sms:+19109030387" style="font-weight:800;text-decoration:underline">910-903-0387</a>.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="tel:+19109030387">Call 910-903-0387</a>
+        <a class="btn btn-outline" href="../#gallery">See Our Work</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Coyote Plumbing LLC. Plumbing, repairs, and bathroom remodel services in Moore County, North Carolina.
+  </footer>
+
+  <div class="call-bar">
+    <a href="tel:+19109030387">Call or text 910-903-0387</a>
+  </div>
+</body>
+</html>
